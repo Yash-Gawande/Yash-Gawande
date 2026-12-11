@@ -129,6 +129,7 @@
 - Implemented business logic, database queries, filtering and pagination to support placement workflows and data management
 - Debugged backend issues, improved **API reliability** and ensured **data consistency** across modules
 - Collaborated on integrating youth skilling and placement functionality to streamline recruitment operations
+- Optimized multiple REST APIs, reducing response times from 3–25 seconds to under 100 milliseconds, achieving over 96% reduction in latency through   database query optimization and efficient backend processing.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
